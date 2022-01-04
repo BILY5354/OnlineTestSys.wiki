@@ -1,3 +1,11 @@
+想网页的输出类型为xlxs，则需到tomcat->conf->web.xml中寻找<mime-type></mime-type>标签包含的东西
+```xml
+<mime-mapping>
+        <extension>xlsx</extension>
+        <mime-type>application/vnd.openxmlformats-officedocument.spreadsheetml.sheet</mime-type>
+</mime-mapping>
+```
+
 ```java
 package com.itheima.service.store;
 
